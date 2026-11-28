@@ -2,7 +2,7 @@
 
 **What if NFL teams traded like stocks?** This project ranks all 32 NFL franchises as if they were market assets. It weighs each team's long-term "fundamentals" (all-time win percentage) against its recent "momentum" (recent win rate and point differential). Each team then gets a market signal: Blue Chip, Buy, Hold, Sell or Speculative.
 
-**[▶ Live dashboard](LINK-TO-STREAMLIT-APP)** · Python · pandas · Streamlit · Altair · pytest
+**[▶ Live dashboard](https://nfl--market-index.streamlit.app/)** · Python · pandas · Streamlit · Altair · pytest
 
 ![Dashboard screenshot](images/dashboard.png)
 
@@ -61,7 +61,7 @@ Across all 32 teams, the index gives 2 Blue Chip, 5 Buy, 8 Hold, 12 Sell and 5 S
 ## Run it locally
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/nfl-franchise-market-index.git
+git clone https://github.com/williampiecyk/nfl-franchise-market-index.git
 cd nfl-franchise-market-index
 pip install -r requirements.txt
 python -m streamlit run finalproject/app.py
