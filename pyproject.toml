@@ -1,0 +1,7 @@
+[project]
+name = "finalproject"
+description = "NFL Franchise Market Index: ranks NFL teams like market assets using all-time performance and recent momentum"
+version = "1.0.0"
+
+[tool.setuptools]
+packages = ["finalproject"]

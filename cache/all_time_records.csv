@@ -1,0 +1,33 @@
+team,all_time_wins,all_time_losses,all_time_win_pct,team_abbr,all_time_games
+Green Bay Packers,819.0,611.0,0.572,GB,1430.0
+Dallas Cowboys,576.0,432.0,0.571,DAL,1008.0
+Baltimore Ravens,276.0,208.0,0.57,BAL,484.0
+New England Patriots,559.0,449.0,0.555,NE,1008.0
+Chicago Bears,809.0,652.0,0.554,CHI,1461.0
+Kansas City Chiefs,553.0,452.0,0.55,KC,1005.0
+Minnesota Vikings,546.0,446.0,0.55,MIN,992.0
+Miami Dolphins,511.0,418.0,0.55,MIA,929.0
+San Francisco 49ers,642.0,531.0,0.547,SF,1173.0
+Pittsburgh Steelers,691.0,592.0,0.538,PIT,1283.0
+Denver Broncos,532.0,475.0,0.528,DEN,1007.0
+Seattle Seahawks,416.0,376.0,0.525,SEA,792.0
+Indianapolis Colts,572.0,519.0,0.524,IND,1091.0
+New York Giants,728.0,676.0,0.518,NYG,1404.0
+Los Angeles Rams,636.0,611.0,0.51,LAR,1247.0
+Las Vegas Raiders,512.0,494.0,0.509,LV,1006.0
+Cleveland Browns,567.0,560.0,0.503,CLE,1127.0
+Philadelphia Eagles,649.0,645.0,0.502,PHI,1294.0
+Los Angeles Chargers,505.0,501.0,0.502,LAC,1006.0
+Washington Commanders,646.0,660.0,0.495,WAS,1306.0
+Buffalo Bills,498.0,510.0,0.494,BUF,1008.0
+Tennessee Titans,482.0,529.0,0.477,TEN,1011.0
+New Orleans Saints,423.0,491.0,0.463,NO,914.0
+Detroit Lions,615.0,717.0,0.462,DET,1332.0
+Cincinnati Bengals,409.0,490.0,0.455,CIN,899.0
+Carolina Panthers,227.0,273.0,0.454,CAR,500.0
+Houston Texans,174.0,214.0,0.449,HOU,388.0
+Atlanta Falcons,406.0,521.0,0.438,ATL,927.0
+New York Jets,436.0,573.0,0.432,NYJ,1009.0
+Jacksonville Jaguars,215.0,286.0,0.429,JAX,501.0
+Arizona Cardinals,596.0,826.0,0.419,ARI,1422.0
+Tampa Bay Buccaneers,326.0,466.0,0.412,TB,792.0
